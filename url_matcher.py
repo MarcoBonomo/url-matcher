@@ -622,9 +622,6 @@ def find_h1_counter_matches(df_404s, df_existing, url_col_404, url_col_existing,
     
     return matches, len(plp_candidates)
 
-def setup_openai_client(api_key: str) -> OpenAI:
-    """Initialize OpenAI client with provided API key"""
-    return OpenAI(api_key=api_key)
 
 def load_file(uploaded_file):
     """Load uploaded file"""
@@ -1133,4 +1130,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
