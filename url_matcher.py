@@ -3,8 +3,6 @@ import pandas as pd
 from difflib import SequenceMatcher
 from urllib.parse import urlparse
 import io
-import openai
-from openai import OpenAI
 import json
 import time
 from typing import List, Dict, Tuple
@@ -1135,3 +1133,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
