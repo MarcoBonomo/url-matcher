@@ -1128,5 +1128,10 @@ def main():
         - Additional columns are preserved in output
         """)
 
+# Fixed main execution
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:
+        st.error(f"An unexpected error occurred: {str(e)}")
+        st.error("Please check your data and column mappings, then try again.")
